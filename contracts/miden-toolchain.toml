@@ -1,0 +1,11 @@
+[toolchain]
+channel = "stable"
+components = [
+    "core",
+    "protocol",
+    "vm",
+    "client",
+    "midenc",
+    "cargo-miden",
+    "faucet-client",
+]

@@ -1,0 +1,12 @@
+[workspace]
+members = [
+    "bank-account",
+    "deposit-note",
+    "withdraw-request-note",
+    "init-tx-script"
+]
+resolver = "2"
+edition = "2024"
+
+[workspace.dependencies]
+miden = { version = "0.10" }
